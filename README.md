@@ -25,6 +25,7 @@ Ahora mismo estoy buscando trabajo como analista de datos o desarrollador Python
   <img src="https://img.shields.io/badge/NumPy-1e293b?style=flat-square" />
   <img src="https://img.shields.io/badge/XGBoost-1e293b?style=flat-square" />
   <img src="https://img.shields.io/badge/Streamlit-1e293b?style=flat-square" />
+  <img src="https://img.shields.io/badge/DuckDB-1e293b?style=flat-square" />
   <img src="https://img.shields.io/badge/LangChain-1e293b?style=flat-square" />
   <img src="https://img.shields.io/badge/Hugging_Face-1e293b?style=flat-square" />
   <img src="https://img.shields.io/badge/Excel-1e293b?style=flat-square" />
@@ -49,6 +50,21 @@ Una app para gestionar rutinas de gimnasio y crear rutinas adaptadas a cada usua
 </td>
 <td width="50%" valign="top">
 
+**Mis entrenos en datos**
+
+<a href="https://zgvn3rtqcusdu3ybehuuoe.streamlit.app/"><img src="assets/entrenos.png" width="100%" /></a>
+
+Analizo mis propios entrenos de Gym Tracker como si fueran datos de una empresa: limpieza, base de datos con SQL y un dashboard. Así vi qué ejercicios tenía estancados y que había dejado de apuntar el RIR.
+
+<sub>Python · Pandas · SQL · DuckDB · Streamlit · Plotly</sub>
+
+[Código](https://github.com/danialco9/analisis-entrenamiento) · [Probar la demo](https://zgvn3rtqcusdu3ybehuuoe.streamlit.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **Predicción de riesgo de lesión**
 
 <a href="https://danialco9.vercel.app/#demos"><img src="assets/prediccion-lesiones.png" width="100%" /></a>
@@ -60,8 +76,6 @@ Mi TFM. Un modelo con XGBoost que estima el riesgo de lesión de un deportista s
 [Código](https://github.com/danialco9/proyecto-final) · [Probar la demo](https://danialco9.vercel.app/#demos)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Asistente de cocina con IA**
@@ -75,6 +89,8 @@ Un asistente que responde preguntas de cocina buscando en sus propios documentos
 [Código](https://github.com/danialco9/asistente-experto)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Base de datos de hábitos saludables**
@@ -88,8 +104,6 @@ Diseño y consultas de una base de datos sobre hábitos de jóvenes deportistas.
 [Código](https://github.com/danialco9/proyecto-sql) · [Probar la demo](https://danialco9.vercel.app/#demos)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **Ventas de una tienda online**
@@ -103,6 +117,8 @@ Análisis de un millón de ventas y un modelo para predecir qué clientes vuelve
 [Código](https://github.com/danialco9/proyecto-machine-learning)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **Reseñas de clientes con NLP**
